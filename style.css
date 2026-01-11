@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+
+body {
+  min-height: 100vh;
+  background: url("./hero-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 55%;
+  background: url("assets/bg.jpg") center/cover no-repeat;
+  position: relative;
+  color: white;
+}
+
+.left .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(30, 80, 40, 0.9),
+    rgba(180, 150, 70, 0.85)
+  );
+}
+
+.left .content {
+  position: relative;
+  padding: 50px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  background: gold;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.logo h3 {
+  font-size: 22px;
+}
+
+.logo span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.left h1 {
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.left h1 span {
+  color: #f5d98b;
+}
+
+.left p {
+  max-width: 420px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  font-size: 14px;
+}
+
+small {
+  opacity: 0.8;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 45%;
+  background: #faf7f2;
+  padding: 80px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.progress {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.progress span {
+  height: 6px;
+  width: 70px;
+  background: #e6e1d8;
+  border-radius: 10px;
+}
+
+.progress .active {
+  background: #2f6b3f;
+}
+
+.right h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.right p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 18px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 18px;
+  font-size: 18px;
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(90deg, #2f6b3f, #e2c670);
+  transition: opacity 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .left {
+    height: 50vh;
+  }
+}
